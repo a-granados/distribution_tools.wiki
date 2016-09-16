@@ -1,1 +1,1 @@
-This is a set of bash-scripts for parallel computing and distribution in beowulf-like clusters.
+This is a set of bash-scripts for parallel computing and distribution in beowulf-like clusters. Some scripts are designed to send different instances in a single computer while others send instances via ssh or rsh in a network.
