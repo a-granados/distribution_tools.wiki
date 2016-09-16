@@ -1,1 +1,4 @@
 This is a set of bash-scripts for parallel computing and distribution in beowulf-like clusters. Some scripts are designed to send different instances in a single computer while others send instances via ssh or rsh in a network.
+
+Each script has its own "help" and description. Here you find rough description of what they do.
+- distribute.sh. This script launches a program a number of times for different parameter values. These are launched through a network and, ideally, the home folder is a shared folder that each node can see. The nodes, or clients, are written in the filde "clientlist", we should be located at the home directory
